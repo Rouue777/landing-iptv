@@ -11,7 +11,7 @@ export function Hero() {
     <section
       id="inicio"
       aria-labelledby="hero-title"
-      className="relative flex min-h-screen w-full items-center justify-center overflow-hidden bg-[#080b12] px-5 pb-12 pt-20 sm:px-6"
+      className="relative flex h-screen min-h-[600px] w-full items-center justify-center overflow-hidden bg-[#080b12] px-5 sm:px-6"
     >
       {/* Background */}
       <div className="pointer-events-none absolute inset-0">
@@ -26,11 +26,11 @@ export function Hero() {
       </div>
 
       {/* Conteúdo principal */}
-      <div className="relative z-10 mx-auto flex w-full max-w-6xl flex-col items-center">
+      <div className="relative z-10 mx-auto flex w-full max-w-6xl flex-col items-center justify-center">
 
         {/* Núcleo principal */}
         <div className="relative flex w-full items-center justify-center">
-          <div className="relative aspect-square w-full max-w-[680px]">
+          <div className="relative aspect-square w-full max-w-[min(68vh,600px)]">
             <EnergyParticles />
             <EnergyConnections />
             <PlatformOrbit />
