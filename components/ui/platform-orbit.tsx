@@ -26,7 +26,7 @@ export function PlatformOrbit() {
                     >
                         <PlatformNode
                             name={platform.name}
-                            initials={platform.initials}
+                            logo={platform.logo}
                             index={index}
                         />
                     </div>

@@ -6,7 +6,7 @@ import { motion } from "motion/react";
 export function HeroCore() {
   return (
     <div
-      className="relative flex aspect-square w-full max-w-[520px] items-center justify-center"
+      className="relative flex aspect-square w-full items-center justify-center"
       aria-label="Núcleo central da plataforma"
     >
       {/* Iluminação externa */}
@@ -74,11 +74,33 @@ export function HeroCore() {
           ease: "easeInOut",
         }}
       >
+        {/* Borda interna */}
         <div className="absolute inset-2 rounded-full border border-white/5" />
 
-        <span className="relative text-xl font-bold tracking-[0.2em] text-white sm:text-2xl">
-          STREAM<span className="text-sky-400">.</span>
-        </span>
+        {/* Logo circular com pulsação suave */}
+        <motion.div
+          className="relative z-10 aspect-square w-[68%] overflow-hidden rounded-full border border-sky-300/20 bg-[#080b12] shadow-[0_0_18px_rgba(56,189,248,0.2)]"
+          animate={{
+            scale: [1, 1.025, 1],
+            opacity: [0.92, 1, 0.92],
+            boxShadow: [
+              "0 0 12px rgba(56,189,248,0.15)",
+              "0 0 24px rgba(56,189,248,0.35)",
+              "0 0 12px rgba(56,189,248,0.15)",
+            ],
+          }}
+          transition={{
+            duration: 4,
+            repeat: Infinity,
+            ease: "easeInOut",
+          }}
+        >
+          <img
+            src="/logos/Playscreen.jpg"
+            alt="PlayScreen"
+            className="h-full w-full rounded-full object-cover object-center"
+          />
+        </motion.div>
       </motion.div>
 
       {/* Pontos luminosos */}

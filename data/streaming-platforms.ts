@@ -3,41 +3,41 @@ export const streamingPlatforms = [
   {
     id: "netflix",
     name: "Netflix",
-    initials: "N",
+    logo: "/logos/netflix.jpg",
   },
   {
-    id: "prime-video",
-    name: "Prime Video",
-    initials: "P",
-  },
-  {
-    id: "disney",
-    name: "Disney+",
-    initials: "D",
-  },
-  {
-    id: "max",
-    name: "Max",
-    initials: "M",
-  },
-  {
-    id: "globoplay",
-    name: "Globoplay",
-    initials: "G",
+    id: "hbo-max",
+    name: "HBO Max",
+    logo: "/logos/hbo-max.jpg",
   },
   {
     id: "crunchyroll",
     name: "Crunchyroll",
-    initials: "C",
+    logo: "/logos/crunchyroll.jpg",
   },
   {
-    id: "paramount",
-    name: "Paramount+",
-    initials: "P+",
+    id: "ufc",
+    name: "UFC",
+    logo: "/logos/ufc.jpg",
   },
   {
-    id: "apple-tv",
-    name: "Apple TV+",
-    initials: "A",
+    id: "prime-video",
+    name: "Prime Video",
+    logo: "/logos/prime-video.jpg",
+  },
+  {
+    id: "telecine",
+    name: "Telecine",
+    logo: "/logos/telecine.jpg",
+  },
+  {
+    id: "espn",
+    name: "ESPN",
+    logo: "/logos/espn.jpg",
+  },
+  {
+    id: "disney-plus",
+    name: "Disney+",
+    logo: "/logos/disney-plus.jpg",
   },
 ];
