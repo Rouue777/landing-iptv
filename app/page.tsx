@@ -4,9 +4,12 @@ import { Hero } from "@/components/sections/hero";
 
 export default function Home() {
   return (
-    <main>
+    <>
       <Navbar />
-      <Hero />
-    </main>
+
+      <main id="conteudo-principal">
+        <Hero />
+      </main>
+    </>
   );
 }

@@ -7,11 +7,13 @@ export function HeroCore() {
   return (
     <div
       className="relative flex aspect-square w-full items-center justify-center"
-      aria-label="Núcleo central da plataforma"
+      role="img"
+      aria-label="Identidade visual da PlayScreen, representada por um núcleo central com anéis orbitais"
     >
       {/* Iluminação externa */}
       <motion.div
         className="absolute h-[75%] w-[75%] rounded-full bg-sky-500/10 blur-[90px]"
+        aria-hidden="true"
         animate={{
           scale: [0.95, 1.08, 0.95],
           opacity: [0.45, 0.7, 0.45],
@@ -26,6 +28,7 @@ export function HeroCore() {
       {/* Anel externo */}
       <motion.div
         className="absolute h-[94%] w-[94%] rounded-full border border-sky-400/10"
+        aria-hidden="true"
         animate={{ rotate: 360 }}
         transition={{ duration: 45, repeat: Infinity, ease: "linear" }}
       >
@@ -35,6 +38,7 @@ export function HeroCore() {
       {/* Segundo anel */}
       <motion.div
         className="absolute h-[78%] w-[78%] rounded-full border border-sky-400/15"
+        aria-hidden="true"
         animate={{ rotate: -360 }}
         transition={{ duration: 32, repeat: Infinity, ease: "linear" }}
       >
@@ -44,6 +48,7 @@ export function HeroCore() {
       {/* Terceiro anel */}
       <motion.div
         className="absolute h-[62%] w-[62%] rounded-full border border-sky-300/20"
+        aria-hidden="true"
         animate={{ rotate: 360 }}
         transition={{ duration: 25, repeat: Infinity, ease: "linear" }}
       >
@@ -53,6 +58,7 @@ export function HeroCore() {
       {/* Anel interno */}
       <motion.div
         className="absolute h-[46%] w-[46%] rounded-full border border-sky-400/20"
+        aria-hidden="true"
         animate={{ rotate: -360 }}
         transition={{ duration: 38, repeat: Infinity, ease: "linear" }}
       />
@@ -75,7 +81,8 @@ export function HeroCore() {
         }}
       >
         {/* Borda interna */}
-        <div className="absolute inset-2 rounded-full border border-white/5" />
+        <div className="absolute inset-2 rounded-full border border-white/5"
+        aria-hidden="true" />
 
         {/* Logo circular com pulsação suave */}
         <motion.div
@@ -104,11 +111,11 @@ export function HeroCore() {
       </motion.div>
 
       {/* Pontos luminosos */}
-      <div className="absolute left-[15%] top-[28%] h-1.5 w-1.5 rounded-full bg-sky-300 shadow-[0_0_12px_4px_rgba(56,189,248,0.5)]" />
+      <div className="absolute left-[15%] top-[28%] h-1.5 w-1.5 rounded-full bg-sky-300 shadow-[0_0_12px_4px_rgba(56,189,248,0.5)] " aria-hidden="true"/>
 
-      <div className="absolute right-[17%] top-[20%] h-1 w-1 rounded-full bg-sky-200 shadow-[0_0_10px_3px_rgba(56,189,248,0.5)]" />
+      <div className="absolute right-[17%] top-[20%] h-1 w-1 rounded-full bg-sky-200 shadow-[0_0_10px_3px_rgba(56,189,248,0.5)]" aria-hidden="true"/>
 
-      <div className="absolute bottom-[18%] right-[25%] h-1.5 w-1.5 rounded-full bg-sky-300 shadow-[0_0_12px_4px_rgba(56,189,248,0.4)]" />
+      <div className="absolute bottom-[18%] right-[25%] h-1.5 w-1.5 rounded-full bg-sky-300 shadow-[0_0_12px_4px_rgba(56,189,248,0.4)]" aria-hidden="true"/>
     </div>
   );
 }

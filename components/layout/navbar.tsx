@@ -4,6 +4,7 @@
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
+import Image from "next/image";
 
 const navigation = [
   { label: "Início", href: "#inicio" },
@@ -20,12 +21,20 @@ export function Navbar() {
       <nav className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6 lg:px-10">
 
         {/* Logo provisória */}
-        <Link
-          href="#inicio"
-          className="text-xl font-bold tracking-wider text-white"
-        >
-          STREAM<span className="text-sky-400">.</span>
-        </Link>
+        <a href="#inicio" className="flex items-center gap-2">
+          <Image
+            src="/logos/favicon.jpg"
+            alt="PlayScreen"
+            width={44}
+            height={44}
+            className="rounded-full object-cover"
+            priority
+          />
+          <span className="text-xl font-bold tracking-tight">
+            <span className="text-white">Play</span>
+            <span className="text-sky-400">Screen</span>
+          </span>
+        </a>
 
         {/* Navegação desktop */}
         <div className="hidden items-center gap-9 md:flex">
@@ -42,12 +51,7 @@ export function Navbar() {
 
         {/* Acesso */}
         <div className="hidden md:block">
-          <Link
-            href="#login"
-            className="rounded-lg border border-white/15 px-5 py-2.5 text-sm font-medium text-white transition-all hover:border-sky-400 hover:bg-sky-400/10"
-          >
-            Entrar
-          </Link>
+
         </div>
 
         {/* Menu mobile */}
@@ -76,13 +80,7 @@ export function Navbar() {
               </Link>
             ))}
 
-            <Link
-              href="#login"
-              onClick={() => setMenuOpen(false)}
-              className="w-fit rounded-lg border border-white/15 px-5 py-2.5 text-sm text-white"
-            >
-              Entrar
-            </Link>
+
           </div>
         </div>
       )}

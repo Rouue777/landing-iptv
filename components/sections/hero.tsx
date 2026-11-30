@@ -10,12 +10,18 @@ export function Hero() {
   return (
     <section
       id="inicio"
+      aria-labelledby="hero-title"
       className="relative flex min-h-screen w-full items-center justify-center overflow-hidden bg-[#080b12] px-5 pb-12 pt-20 sm:px-6"
     >
       {/* Background */}
       <div className="pointer-events-none absolute inset-0">
+        {/* Imagem cinematográfica */}
+        <div className="absolute inset-0 bg-[url('/logos/background.jpg')] bg-cover bg-center opacity-20" />
+
+        {/* Iluminação central */}
         <div className="absolute left-1/2 top-[40%] h-[650px] w-[650px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-sky-500/10 blur-[140px]" />
 
+        {/* Iluminação inferior */}
         <div className="absolute bottom-0 left-1/2 h-[300px] w-[700px] -translate-x-1/2 rounded-full bg-blue-500/5 blur-[120px]" />
       </div>
 
@@ -38,7 +44,8 @@ export function Hero() {
 
 
           {/* Headline */}
-          <h1 className="max-w-2xl text-2xl font-semibold tracking-tight text-white sm:text-3xl lg:text-4xl">
+          <h1 className="max-w-2xl text-2xl font-semibold tracking-tight text-white sm:text-3xl lg:text-4xl"
+            id="hero-title">
             Um universo de entretenimento{" "}
             <span className="bg-gradient-to-r from-sky-300 to-blue-500 bg-clip-text text-transparent">
               em um só lugar.
@@ -49,7 +56,7 @@ export function Hero() {
           <div className="mt-6 flex flex-wrap justify-center gap-3">
             <a
               href="#servicos"
-              className="group inline-flex items-center gap-2 rounded-lg bg-sky-500 px-5 py-3 text-sm font-semibold text-white shadow-[0_0_25px_rgba(56,189,248,0.2)] transition-all duration-300 hover:-translate-y-1 hover:bg-sky-400 hover:shadow-[0_0_35px_rgba(56,189,248,0.35)]"
+              className="group inline-flex items-center gap-2 rounded-lg bg-sky-500 px-5 py-3 text-sm font-semibold text-white shadow-[0_0_25px_rgba(56,189,248,0.2)] transition-all duration-300 hover:-translate-y-1 hover:bg-sky-400 hover:shadow-[0_0_35px_rgba(56,189,248,0.35)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-400"
             >
               Explorar serviços
               <span className="transition-transform duration-300 group-hover:translate-x-1">
@@ -59,7 +66,7 @@ export function Hero() {
 
             <a
               href="#suporte"
-              className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-5 py-3 text-sm font-semibold text-white transition-all duration-300 hover:border-sky-400/50 hover:bg-white/5"
+              className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-5 py-3 text-sm font-semibold text-white transition-all duration-300 hover:border-sky-400/50 hover:bg-white/5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-400"
             >
               Falar com suporte
             </a>

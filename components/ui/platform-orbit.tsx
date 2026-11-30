@@ -3,35 +3,39 @@ import { streamingPlatforms } from "@/data/streaming-platforms";
 import { PlatformNode } from "@/components/ui/platform-node";
 
 export function PlatformOrbit() {
-    return (
-        <div className="absolute inset-0">
-            {streamingPlatforms.map((platform, index) => {
-                const angle =
-                    (index / streamingPlatforms.length) * Math.PI * 2 - Math.PI / 2;
+  return (
+    <div
+      className="absolute inset-0"
+      aria-label="Plataformas de entretenimento disponíveis"
+    >
+      {streamingPlatforms.map((platform, index) => {
+        const angle =
+          (index / streamingPlatforms.length) * Math.PI * 2 -
+          Math.PI / 2;
 
-                const radius = 43;
+        const radius = 43;
 
-                const x = 50 + radius * Math.cos(angle);
-                const y = 50 + radius * Math.sin(angle);
+        const x = 50 + radius * Math.cos(angle);
+        const y = 50 + radius * Math.sin(angle);
 
-                return (
-                    <div
-                        key={platform.id}
-                        className="absolute"
-                        style={{
-                            left: `${x}%`,
-                            top: `${y}%`,
-                            transform: "translate(-50%, -50%)",
-                        }}
-                    >
-                        <PlatformNode
-                            name={platform.name}
-                            logo={platform.logo}
-                            index={index}
-                        />
-                    </div>
-                );
-            })}
-        </div>
-    );
+        return (
+          <div
+            key={platform.id}
+            className="absolute"
+            style={{
+              left: `${x}%`,
+              top: `${y}%`,
+              transform: "translate(-50%, -50%)",
+            }}
+          >
+            <PlatformNode
+              name={platform.name}
+              logo={platform.logo}
+              index={index}
+            />
+          </div>
+        );
+      })}
+    </div>
+  );
 }
