@@ -1,6 +1,7 @@
 
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+
 import "./globals.css";
 import { FloatingWhatsApp } from "@/components/layout/floating-whatsapp";
 
@@ -18,24 +19,45 @@ export const metadata: Metadata = {
   },
 
   description:
-    "PlayScreen: seu universo de entretenimento em um só lugar. Conheça nossos serviços e descubra novas experiências.",
+    "Conheça a PlayScreen e descubra uma experiência de entretenimento para TV, celular e computador. Escolha seu plano e fale com nossa equipe.",
 
   applicationName: "PlayScreen",
+
+  keywords: [
+    "PlayScreen",
+    "entretenimento",
+    "filmes",
+    "séries",
+    "esportes",
+    "animes",
+    "TV",
+    "celular",
+    "computador",
+  ],
 
   openGraph: {
     title: "PlayScreen | Seu entretenimento em um só lugar",
     description:
-      "Descubra o universo de entretenimento da PlayScreen.",
+      "Descubra a experiência PlayScreen e aproveite seus conteúdos favoritos em diferentes dispositivos.",
     siteName: "PlayScreen",
     locale: "pt_BR",
     type: "website",
+    images: [
+      {
+        url: "/logos/Playscreen.jpg",
+        width: 1200,
+        height: 630,
+        alt: "PlayScreen - Seu entretenimento em um só lugar",
+      },
+    ],
   },
 
   twitter: {
     card: "summary_large_image",
     title: "PlayScreen | Seu entretenimento em um só lugar",
     description:
-      "Descubra o universo de entretenimento da PlayScreen.",
+      "Descubra a experiência PlayScreen em diferentes dispositivos.",
+    images: ["/logos/Playscreen.jpg"],
   },
 
   robots: {

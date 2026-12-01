@@ -14,4 +14,7 @@ export const whatsappMessages = {
 
   content: (title: string) =>
     `Olá! Quero assistir ${title} pela PlayScreen!  Como faço para começar?`,
+
+  plan: (planName: string, price: number) =>
+    `Olá! Tenho interesse no ${planName} da PlayScreen, no valor de R$ ${price.toFixed(2).replace(".", ",")}. Gostaria de saber como faço para contratar!`,
 };
