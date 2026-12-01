@@ -1,10 +1,10 @@
-
 "use client";
 
 import { useRef } from "react";
 import { motion } from "motion/react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { ContentCard } from "@/components/ui/content-card";
+import { getWhatsAppLink, whatsappMessages } from "@/lib/whatsapp";
 
 interface Content {
   id: number;
@@ -37,7 +37,7 @@ export function ContentCarousel({ items }: ContentCarouselProps) {
       <button
         onClick={() => scroll("left")}
         aria-label="Ver conteúdos anteriores"
-       className="absolute left-2 top-1/2 z-20 hidden h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-white/10 bg-[#111827]/90 text-white shadow-xl backdrop-blur-md transition-all duration-300 hover:scale-110 hover:border-sky-400/40 hover:bg-sky-500/20 md:flex md:opacity-0 md:group-hover/carousel:opacity-100"
+        className="absolute left-2 top-1/2 z-20 hidden h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-white/10 bg-[#111827]/90 text-white shadow-xl backdrop-blur-md transition-all duration-300 hover:scale-110 hover:border-sky-400/40 hover:bg-sky-500/20 md:flex md:opacity-0 md:group-hover/carousel:opacity-100"
       >
         <ChevronLeft size={22} />
       </button>
@@ -53,6 +53,7 @@ export function ContentCarousel({ items }: ContentCarouselProps) {
               title={item.title}
               image={item.image}
               category={item.category}
+              href={getWhatsAppLink(whatsappMessages.content(item.title))}
             />
           </div>
         ))}
@@ -62,7 +63,7 @@ export function ContentCarousel({ items }: ContentCarouselProps) {
       <button
         onClick={() => scroll("right")}
         aria-label="Ver próximos conteúdos"
-       className="absolute right-2 top-1/2 z-20 hidden h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-white/10 bg-[#111827]/90 text-white shadow-xl backdrop-blur-md transition-all duration-300 hover:scale-110 hover:border-sky-400/40 hover:bg-sky-500/20 md:flex md:opacity-0 md:group-hover/carousel:opacity-100"
+        className="absolute right-2 top-1/2 z-20 hidden h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-white/10 bg-[#111827]/90 text-white shadow-xl backdrop-blur-md transition-all duration-300 hover:scale-110 hover:border-sky-400/40 hover:bg-sky-500/20 md:flex md:opacity-0 md:group-hover/carousel:opacity-100"
       >
         <ChevronRight size={22} />
       </button>

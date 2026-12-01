@@ -5,6 +5,7 @@ import { HeroCore } from "@/components/ui/hero-core";
 import { PlatformOrbit } from "@/components/ui/platform-orbit";
 import { EnergyConnections } from "@/components/ui/energy-connections";
 import { EnergyParticles } from "@/components/ui/energy-particles";
+import { getWhatsAppLink, whatsappMessages } from "@/lib/whatsapp";
 
 export function Hero() {
   return (
@@ -65,7 +66,9 @@ export function Hero() {
             </a>
 
             <a
-              href="#suporte"
+              href={getWhatsAppLink(whatsappMessages.support)}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-5 py-3 text-sm font-semibold text-white transition-all duration-300 hover:border-sky-400/50 hover:bg-white/5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-400"
             >
               Falar com suporte

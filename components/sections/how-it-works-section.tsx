@@ -107,7 +107,7 @@ export function HowItWorksSection() {
 
 
                     <a
-                        href="https://wa.me/5571993090095?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20a%20PlayScreen%20e%20solicitar%20meu%20teste%20gratuito%20de%2024%20horas."
+                        href="https://wa.me/5571994054208?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20a%20PlayScreen%20e%20solicitar%20meu%20teste%20gratuito%20de%2024%20horas."
                         target="_blank"
                         rel="noopener noreferrer"
                         className="mt-7 inline-flex items-center justify-center gap-2 rounded-full bg-sky-500 px-7 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-sky-400 hover:shadow-lg hover:shadow-sky-500/20"

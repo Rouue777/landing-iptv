@@ -2,13 +2,16 @@
 "use client";
 
 import { motion } from "motion/react";
+import { getWhatsAppLink, whatsappMessages } from "@/lib/whatsapp";
 
 export function HeroCore() {
   return (
-    <div
-      className="relative flex aspect-square w-full items-center justify-center"
-      role="img"
-      aria-label="Identidade visual da PlayScreen, representada por um núcleo central com anéis orbitais"
+    <a
+      href={getWhatsAppLink(whatsappMessages.hero)}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Conheça a PlayScreen pelo WhatsApp"
+      className="relative flex aspect-square w-full cursor-pointer items-center justify-center rounded-full outline-none focus-visible:ring-2 focus-visible:ring-sky-400 focus-visible:ring-offset-4 focus-visible:ring-offset-[#080b12]"
     >
       {/* Iluminação externa */}
       <motion.div
@@ -65,7 +68,7 @@ export function HeroCore() {
 
       {/* Núcleo central */}
       <motion.div
-        className="relative z-10 flex h-32 w-32 items-center justify-center rounded-full border border-sky-300/40 bg-gradient-to-br from-sky-400/20 via-[#0b1728] to-[#080b12] shadow-[inset_0_0_25px_rgba(56,189,248,0.12)] sm:h-40 sm:w-40"
+        className="relative z-10 flex h-32 w-32 items-center justify-center rounded-full border border-sky-300/40 bg-gradient-to-br from-sky-400/20 via-[#0b1728] to-[#080b12] shadow-[inset_0_0_25px_rgba(56,189,248,0.12)] transition-colors duration-300 group-hover:border-sky-300/70 sm:h-40 sm:w-40"
         animate={{
           scale: [1, 1.035, 1],
           boxShadow: [
@@ -81,10 +84,12 @@ export function HeroCore() {
         }}
       >
         {/* Borda interna */}
-        <div className="absolute inset-2 rounded-full border border-white/5"
-        aria-hidden="true" />
+        <div
+          className="absolute inset-2 rounded-full border border-white/5"
+          aria-hidden="true"
+        />
 
-        {/* Logo circular com pulsação suave */}
+        {/* Logo circular */}
         <motion.div
           className="relative z-10 aspect-square w-[68%] overflow-hidden rounded-full border border-sky-300/20 bg-[#080b12] shadow-[0_0_18px_rgba(56,189,248,0.2)]"
           animate={{
@@ -111,11 +116,20 @@ export function HeroCore() {
       </motion.div>
 
       {/* Pontos luminosos */}
-      <div className="absolute left-[15%] top-[28%] h-1.5 w-1.5 rounded-full bg-sky-300 shadow-[0_0_12px_4px_rgba(56,189,248,0.5)] " aria-hidden="true"/>
+      <div
+        className="absolute left-[15%] top-[28%] h-1.5 w-1.5 rounded-full bg-sky-300 shadow-[0_0_12px_4px_rgba(56,189,248,0.5)]"
+        aria-hidden="true"
+      />
 
-      <div className="absolute right-[17%] top-[20%] h-1 w-1 rounded-full bg-sky-200 shadow-[0_0_10px_3px_rgba(56,189,248,0.5)]" aria-hidden="true"/>
+      <div
+        className="absolute right-[17%] top-[20%] h-1 w-1 rounded-full bg-sky-200 shadow-[0_0_10px_3px_rgba(56,189,248,0.5)]"
+        aria-hidden="true"
+      />
 
-      <div className="absolute bottom-[18%] right-[25%] h-1.5 w-1.5 rounded-full bg-sky-300 shadow-[0_0_12px_4px_rgba(56,189,248,0.4)]" aria-hidden="true"/>
-    </div>
+      <div
+        className="absolute bottom-[18%] right-[25%] h-1.5 w-1.5 rounded-full bg-sky-300 shadow-[0_0_12px_4px_rgba(56,189,248,0.4)]"
+        aria-hidden="true"
+      />
+    </a>
   );
 }

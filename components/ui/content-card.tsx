@@ -7,18 +7,24 @@ interface ContentCardProps {
   title: string;
   image: string;
   category?: string;
+  href: string;
 }
 
 export function ContentCard({
   title,
   image,
   category,
+  href,
 }: ContentCardProps) {
   return (
-    <motion.article
+    <motion.a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={`Quero assistir ${title} pela PlayScreen. Falar pelo WhatsApp.`}
       whileHover={{ y: -8, scale: 1.025 }}
       transition={{ duration: 0.3, ease: "easeOut" }}
-      className="group relative w-[150px] shrink-0 cursor-pointer overflow-hidden rounded-xl border border-white/[0.08] bg-[#111827] shadow-lg transition-all duration-300 hover:border-sky-400/30 hover:shadow-[0_12px_35px_rgba(56,189,248,0.16)] sm:w-[180px] md:w-[200px] lg:w-[210px]"
+      className="group relative block w-[150px] shrink-0 cursor-pointer overflow-hidden rounded-xl border border-white/[0.08] bg-[#111827] shadow-lg transition-all duration-300 hover:border-sky-400/30 hover:shadow-[0_12px_35px_rgba(56,189,248,0.16)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-400 sm:w-[180px] md:w-[200px] lg:w-[210px]"
     >
       <div className="relative aspect-[2/3] overflow-hidden">
         <img
@@ -47,6 +53,6 @@ export function ContentCard({
           </h3>
         </div>
       </div>
-    </motion.article>
+    </motion.a>
   );
 }

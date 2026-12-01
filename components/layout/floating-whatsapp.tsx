@@ -6,7 +6,7 @@ import { MessageCircle } from "lucide-react";
 export function FloatingWhatsApp() {
     return (
         <a
-            href="https://wa.me/5571993090095?text=Ol%C3%A1%21%20Gostaria%20de%20conhecer%20melhor%20a%20PlayScreen."
+            href="https://wa.me/557194054208?text=Ol%C3%A1%21%20Gostaria%20de%20conhecer%20melhor%20a%20PlayScreen."
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Fale conosco pelo WhatsApp"
